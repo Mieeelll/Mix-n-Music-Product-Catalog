@@ -1,0 +1,51 @@
+[00:00:01.570] Server  LOG     
+[00:00:01.570] Server  LOG       We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+[00:00:01.570] Server  LOG       The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+[00:00:01.571] Server  LOG       	- target was set to ES2017 (For top-level `await`. Note: Next.js only polyfills for the esmodules target.)
+[00:00:01.571] Server  LOG       	- include was updated to add '.next/dev/types/**/*.ts'
+[00:00:01.571] Server  LOG     
+[00:00:01.571] Server  LOG       The following mandatory changes were made to your tsconfig.json:
+
+[00:00:01.571] Server  LOG       	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+[00:00:01.572] Server  LOG     
+[00:00:01.856] Server  LOG     ✓ Ready in 1272ms
+[00:00:10.349] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:42.241] Server  LOG     ✓ Compiled in 42ms
+[00:12:04.966] Server  LOG     ✓ Compiled in 74ms
+[00:12:11.477] Server  LOG     ✓ Compiled in 75ms
+[00:13:07.265] Server  LOG     ✓ Compiled in 104ms
+[00:17:45.436] Server  LOG     ✓ Compiled in 6ms
+[00:18:03.295] Server  LOG     ✓ Compiled in 73ms
+[00:18:20.505] Server  LOG     ✓ Compiled in 80ms
+[00:18:35.220] Server  LOG     ✓ Compiled in 81ms
+[00:18:47.723] Server  LOG     ✓ Compiled in 70ms
+[00:18:47.905] Browser ERROR   ./src/components/ProductCard.tsx:80:1
+Parsing ecmascript source code failed
+  78 |     </article>
+  79 |   );
+> 80 | }
+     | ^
+  81 |
+
+Unexpected token. Did you mean `{'}'}` or `&rbrace;`?
+
+Import traces:
+  Client Component Browser:
+    ./src/components/ProductCard.tsx [Client Component Browser]
+    ./src/components/ProductGrid.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/ProductCard.tsx [Client Component SSR]
+    ./src/components/ProductGrid.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+[00:18:56.174] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:58.583] Server  LOG     ✓ Compiled in 76ms
+[00:19:00.326] Server  LOG     ✓ Compiled in 81ms
+[00:21:25.960] Browser WARN    Image with src "/images/acoustic.jpg" was detected as the Largest Contentful Paint (LCP). Please add the `loading="eager"` property if this image is above the fold.
+Read more: https://nextjs.org/docs/app/api-reference/components/image#loading
+[00:21:41.656] Browser WARN    Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+[01:13:44.009] Server  LOG     ✓ Compiled in 222ms

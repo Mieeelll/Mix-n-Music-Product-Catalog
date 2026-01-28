@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-brass: #c9950d;
+  --color-brass-soft: #e8c45a;
+  --color-midnight: #1a1f2e;
+  --color-midnight-soft: #2d3548;
+  --color-cream: #faf8f5;
+  --color-parchment: #f5f1eb;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-body antialiased text-midnight-800;
+    background: linear-gradient(160deg, var(--color-cream) 0%, var(--color-parchment) 50%, #ede8e0 100%);
+    min-height: 100vh;
+  }
+  ::selection {
+    @apply bg-brass-200/80 text-midnight-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
